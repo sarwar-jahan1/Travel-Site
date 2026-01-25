@@ -299,3 +299,47 @@ nav .hamburger{
     flex-direction: column;
     gap: 35px;
 }
+
+footer{
+    background-color: rgba(223, 219, 219, 0.484);
+  
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    padding: 50px 20px;
+}
+.footer-content hr{
+    border: 1px solid black;
+}
+.footer-content p{
+    color: gray;
+    line-height: 25px;
+}
+.footer-content .footer-social-media{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.container .logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    /* font-size: 2.25rem; */
+}
+.container .logo h2{
+    font-size: 2.25rem;
+    font-weight: 900;
+    color: black;
+}
+.container .logo span{
+    color: #FF5400;
+}
+.footer-content .restriction{
+    color: gray;
+}
