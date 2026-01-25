@@ -30,11 +30,7 @@
 
     .container .discount-portion{
         /* background-image: url('Images/Group\ 39.png'); */
-        min-height: 400px;
-    }
-    .discount-portion .card{
-        height: 260px;
-        padding: 10px;
+        min-height: 350px;
     }
 
     .layout-container-1,.layout-container-2,.layout-container-3,
