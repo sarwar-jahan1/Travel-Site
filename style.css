@@ -315,7 +315,8 @@ footer{
     padding: 50px 20px;
 }
 .footer-content hr{
-    border: 1px solid black;
+    border: 1px solid rgba(110, 107, 107, 0.437);
+    width: 100%;
 }
 .footer-content p{
     color: gray;
