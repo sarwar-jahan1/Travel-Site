@@ -120,6 +120,10 @@ nav .hamburger{
     gap: 20px;
     /* width: 50%; */
 }
+.hill-text ul{
+    padding-left: 20px;
+    line-height: 25px;
+}
 
 .main-hill img{
     width: 100%;
