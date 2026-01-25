@@ -1,15 +1,14 @@
-
 @media screen and (max-width:768px) {
     .container{
         max-width: 90%;
     }
     nav .hamburger{
-    display: block;
+        display: block;
     }
     nav ul{
-    display: none;
-}
-    /* Banner */
+        display: none;
+    }
+
     .hero-text form {
         flex-direction: column;
     }
@@ -18,7 +17,6 @@
 
         grid-template-columns: repeat(1,1fr);
         text-align: center;
-        /* max-width: fit-content; */
     }
     .main-hill .hill-text{
         width: 92%;
@@ -41,9 +39,13 @@
         flex-direction: column;
     }
     .pakages-content img{
-    width: 100%;
-    min-height: 220px;
-    /* background-repeat: no-repeat;
-    background-size: cover; */
-}
+        width: 100%;
+        min-height: 220px;
+    
+    }
+
+    .container .new-letter{
+        flex-direction: column;
+    
+    }
 }
